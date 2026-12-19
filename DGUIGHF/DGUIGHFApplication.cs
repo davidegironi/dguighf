@@ -385,7 +385,7 @@ namespace DG.UI.GHF
             }
             catch
             {
-                if (MessageBox.Show("There was an error loading the Exception.\nClose the application?\nIf you click Yes the application will be shutdown immediately. If you click No the application will ignore this error.\nPlease report us this error at the mail address: " + stacktracerSenderMail, "Error", MessageBoxButtons.YesNo, MessageBoxIcon.Error) == DialogResult.Abort)
+                if (MessageBox.Show("There was an error loading the Exception.\nClose the application?\nIf you click Yes the application will be shutdown immediately. If you click No the application will ignore this error.\nPlease report us this error at the mail address: " + stacktracerSenderMail, "Error", MessageBoxButtons.YesNo, MessageBoxIcon.Error) == DialogResult.Yes)
                 {
                     System.Environment.Exit(0);
                 }
@@ -410,7 +410,7 @@ namespace DG.UI.GHF
             }
             catch
             {
-                if (MessageBox.Show("There was an error loading the Exception.\nClose the application?\nIf you click Yes the application will be shutdown immediately. If you click No the application will ignore this error.\nPlease report us this error at the mail address: " + stacktracerSenderMail, "Error", MessageBoxButtons.YesNo, MessageBoxIcon.Error) == DialogResult.Abort)
+                if (MessageBox.Show("There was an error loading the Exception.\nClose the application?\nIf you click Yes the application will be shutdown immediately. If you click No the application will ignore this error.\nPlease report us this error at the mail address: " + stacktracerSenderMail, "Error", MessageBoxButtons.YesNo, MessageBoxIcon.Error) == DialogResult.Yes)
                 {
                     System.Environment.Exit(0);
                 }
