@@ -7,7 +7,7 @@ CREATE DATABASE [tst_dgdataconcurrencyhelper]
  ON  PRIMARY 
 ( NAME = N'tst_dgdataconcurrencyhelper', FILENAME = N'/var/opt/mssql/data/tst_dgdataconcurrencyhelper.mdf' , SIZE = 8192KB , MAXSIZE = UNLIMITED, FILEGROWTH = 65536KB )
  LOG ON 
-( NAME = N'tst_dgdataconcurrencyhelper_log', FILENAME = N'/var/opt/mssql/data/tst_dgdataconcurrencyhelper_log.ldf' , SIZE = 8192KB , MAXSIZE = 2048GB , FILEGROWTH = 65536KB )
+( NAME = N'tst_dgdataconcurrencyhelper_log', FILENAME = N'/var/opt/mssql/data/tst_dgdataconcurrencyhelper_log.ldf' , SIZE = 73728KB , MAXSIZE = 2048GB , FILEGROWTH = 65536KB )
  COLLATE SQL_Latin1_General_CP1_CI_AS
 END;
 IF (1 = FULLTEXTSERVICEPROPERTY('IsFullTextInstalled'))

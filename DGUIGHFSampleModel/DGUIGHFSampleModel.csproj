@@ -4,9 +4,9 @@
     <OutputType>Library</OutputType>
     <RootNamespace>DG.UIGHFSample.Model</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.32420.19</Version>
-    <AssemblyVersion>1.2.32420.19</AssemblyVersion>
-    <FileVersion>1.2.32420.19</FileVersion>
+    <Version>1.2.32421.20</Version>
+    <AssemblyVersion>1.2.32421.20</AssemblyVersion>
+    <FileVersion>1.2.32421.20</FileVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="DG.DataModel" Version="1.2.30116.12" />

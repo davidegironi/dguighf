@@ -7,10 +7,10 @@
     <RootNamespace>DG.UI.GHF</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <AssemblyName>DGUIGHF</AssemblyName>
-    <Version>1.2.32420.19</Version>
-    <AssemblyVersion>1.2.32420.19</AssemblyVersion>
-    <FileVersion>1.2.32420.19</FileVersion>
-    <PackageVersion>1.2.32420.19</PackageVersion>
+    <Version>1.2.32421.20</Version>
+    <AssemblyVersion>1.2.32421.20</AssemblyVersion>
+    <FileVersion>1.2.32421.20</FileVersion>
+    <PackageVersion>1.2.32421.20</PackageVersion>
     <Title>DGUIGHF</Title>
     <Description>UI GUI Helper Framework built for .NET WinForms</Description>
     <Product>DGUIGHF</Product>
