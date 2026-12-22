@@ -1,15 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net472;netcoreapp3.1;net5.0;net6.0;net7.0;net8.0</TargetFrameworks>
+    <TargetFrameworks>net472;netcoreapp3.1;net5.0;net6.0;net7.0;net8.0;net9.0;net10.0</TargetFrameworks>
     <OutputType>Library</OutputType>
     <RootNamespace>DG.UIGHFSample.Model</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.32421.20</Version>
-    <AssemblyVersion>1.2.32421.20</AssemblyVersion>
-    <FileVersion>1.2.32421.20</FileVersion>
+    <Version>1.2.32422.21</Version>
+    <AssemblyVersion>1.2.32422.21</AssemblyVersion>
+    <FileVersion>1.2.32422.21</FileVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DG.DataModel" Version="1.2.30116.12" />
+    <PackageReference Include="DG.DataModel" Version="1.2.32422.15" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DGUIGHFSampleModelEFFramework\DGUIGHFSampleModelEFFramework.csproj" Condition="'$(TargetFramework)' == 'net472'" />
@@ -18,6 +18,8 @@
     <ProjectReference Include="..\DGUIGHFSampleModelEFCore\DGUIGHFSampleModelEFCore.csproj" Condition="'$(TargetFramework)' == 'net6.0'" />
     <ProjectReference Include="..\DGUIGHFSampleModelEFCore\DGUIGHFSampleModelEFCore.csproj" Condition="'$(TargetFramework)' == 'net7.0'" />
     <ProjectReference Include="..\DGUIGHFSampleModelEFCore\DGUIGHFSampleModelEFCore.csproj" Condition="'$(TargetFramework)' == 'net8.0'" />
+    <ProjectReference Include="..\DGUIGHFSampleModelEFCore\DGUIGHFSampleModelEFCore.csproj" Condition="'$(TargetFramework)' == 'net9.0'" />
+    <ProjectReference Include="..\DGUIGHFSampleModelEFCore\DGUIGHFSampleModelEFCore.csproj" Condition="'$(TargetFramework)' == 'net10.0'" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
     <PackageReference Include="EntityFramework" Version="6.0.0" />
@@ -42,5 +44,15 @@
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net9.0'">
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.0" />
   </ItemGroup>
 </Project>

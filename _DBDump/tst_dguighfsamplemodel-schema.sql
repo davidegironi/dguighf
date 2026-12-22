@@ -5,9 +5,9 @@ BEGIN
 CREATE DATABASE [tst_dguighfsamplemodel]
  CONTAINMENT = NONE
  ON  PRIMARY 
-( NAME = N'tst_abuighftest', FILENAME = N'/var/opt/mssql/data/tst_dguighfsamplemodel.mdf' , SIZE = 4096KB , MAXSIZE = UNLIMITED, FILEGROWTH = 1024KB )
+( NAME = N'tst_dguighftest', FILENAME = N'/var/opt/mssql/data/tst_dguighfsamplemodel.mdf' , SIZE = 4096KB , MAXSIZE = UNLIMITED, FILEGROWTH = 1024KB )
  LOG ON 
-( NAME = N'tst_abuighftest_log', FILENAME = N'/var/opt/mssql/data/tst_dguighfsamplemodel_1.ldf' , SIZE = 5184KB , MAXSIZE = 2048GB , FILEGROWTH = 10%)
+( NAME = N'tst_dguighftest_log', FILENAME = N'/var/opt/mssql/data/tst_dguighfsamplemodel_1.ldf' , SIZE = 5184KB , MAXSIZE = 2048GB , FILEGROWTH = 10%)
  COLLATE Latin1_General_CI_AS
 END;
 ALTER DATABASE [tst_dguighfsamplemodel] SET COMPATIBILITY_LEVEL = 100;
